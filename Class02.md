@@ -1,0 +1,19 @@
+Tuesday Oct 29th
+Float floats elements outside of there containing element
+# CSS responsive design
+Great feature in CSS
+`box-sizing: border-box;`
+
+`Section {overflow: hidden;}`
+
+# jQuery
+$(css selector).doSomethingMethod
+Styling
+DOM Manipulation
+Animations
+Event Handling
+
+$ === shorthand for jQuery
+
+jQuery carasselle
+
