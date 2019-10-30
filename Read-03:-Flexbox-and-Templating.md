@@ -5,4 +5,5 @@
   * Complete all steps of this tutorial
 
 **Reference**
-Reference: Handlebars.js Official Documentation
+
+Reference: [Handlebars.js Official Documentation](http://handlebarsjs.com/)
