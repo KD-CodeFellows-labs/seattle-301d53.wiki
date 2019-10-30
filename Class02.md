@@ -15,5 +15,9 @@ Event Handling
 
 $ === shorthand for jQuery
 
-jQuery carasselle
+jQuery carousel
+
+this is contextual this
+
+$(this) is jQuery this referring to the element being operated on 
 
