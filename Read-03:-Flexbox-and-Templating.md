@@ -16,6 +16,12 @@
   - Flex-wrap defines how flex items wrap to the next line.
   - FlexBox has multiple settings for justifying content.
 
+`Display: flex;` turns the display of a container to be flexbox.
+
+`justify-content: <justify setting>;` sets the **horizontal** justify an element, either start, end, center, or 2 spacing types.
+
+`align-items: <align settings>;` sets the **vertical** align an element, either start, end, center or 2 spacing types.
+
 * [Flexbox Froggy](https://flexboxfroggy.com/)
   * Complete all steps of this tutorial
 
