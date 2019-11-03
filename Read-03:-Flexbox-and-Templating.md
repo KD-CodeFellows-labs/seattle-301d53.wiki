@@ -22,6 +22,20 @@
 
 `align-items: <align settings>;` sets the **vertical** align an element, either start, end, center or 2 spacing types.
 
+`flex-direction: <direction setting>;` This property sets the direction items are placed in the container, it accepts row, row-reverse, column, column, or column-reverse.
+
+A combination of flex-direction, align-items, and justify-content can position content.
+
+`order: int...; can control where elements land, 0 means default and positive or negative values moves the order of selected element.
+
+`align-self: <align settings>;`
+
+`flex-wrap: <wrap setting>;` Controls when and how content moves to the next line.
+
+The combination of flex-direction and flex-wrap are often used in combination, there is a shorthand flex-flow which lets you set both, `flex-flow: <flex-direction> / <flex-wrap>.
+
+`align-content: <spacing between lines>;`
+
 * [Flexbox Froggy](https://flexboxfroggy.com/)
   * Complete all steps of this tutorial
 
