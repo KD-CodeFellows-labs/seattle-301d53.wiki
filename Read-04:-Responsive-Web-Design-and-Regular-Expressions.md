@@ -22,7 +22,17 @@ Both grid row and column can be combined, like so.
 grid-column: 2 / span 4;
 grid-row: 1 / 6;
 ```
-`grid-area: intRowStart / intColumnStart / intRowEnd / intColumnEnd;`
+`grid-area: intRowStart / intColumnStart / intRowEnd / intColumnEnd;` is shorthand combining both row and column start and end.
+
+`order: int;` The order property can change the order of a grid by moving the cell to . a new location, this is similiar to `z-index`.
+
+`grid-template-columns: width1 width2 width3 width...` The grid-template-columns property lets you specify the columns and there width on page.
+`grid-template-columns: repeat(count, width);` there is a repeat function that lets you specify columns and width.
+Values for width can take any units, px, em, percent,...
+
+There are also fractional units with fr.
+
+`grid-template-rows` work much the same as columns.
 
 **Reference**
 * [RegExr - Pay particular attention to the cheatsheet](https://regexr.com/)
