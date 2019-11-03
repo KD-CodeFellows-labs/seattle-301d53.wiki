@@ -1,9 +1,11 @@
 **Read**
 * [Learn Handlebars.js in 10 Minutes tutorial](https://tutorialzine.com/2015/01/learn-handlebars-in-10-minutes)
 
-1. Add the Handlebars.js file to your html with a script tag just before the closing body tag but also before any js files that will use the handlebar library.
+0. Add the Handlebars.js file to your html with a script tag just before the closing body tag but also before any js files that will use the handlebar library.
 `<script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/2.0.0/handlebars.js"></script>`
-2. Add the handlebar template inside a script tag in your html head tag.  Set the script tag to have a value of `type="text/x-handlebars-template"`, this is so the browser doesn't try to run the script as javascript.  Build your html template as you would normally inside the script tags and wrap expressions in curly braces `{{}}`.
+1. Add the handlebar template inside a script tag in your html head tag.  Set the script tag to have a value of `type="text/x-handlebars-template"`, this is so the browser doesn't try to run the script as javascript.  Build your html template as you would normally inside the script tags and wrap expressions in curly braces `{{}}`.
+2. Expressions inside 2 curly braces `{{ }}` will be printed as is, if the expression contains raw html you can print that as it is by placing inside 3 curly braces `{{{ }}}`.
+3. Helpers like `#each` can help with context so you can access properties of objects.
  
 
 * [A Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
