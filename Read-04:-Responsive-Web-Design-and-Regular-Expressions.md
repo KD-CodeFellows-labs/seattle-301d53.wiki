@@ -34,6 +34,8 @@ There are also fractional units with fr.
 
 `grid-template-rows` work much the same as columns.
 
+`grid-template: <grid-template-rows> / <grid-template-columns>;` Shorthand for rows and columns exist.
+
 **Reference**
 * [RegExr - Pay particular attention to the cheatsheet](https://regexr.com/)
 * [Regex Tutorial](https://medium.com/factory-mind/regex-tutorial-a-simple-cheatsheet-by-examples-649dc1c3f285)
