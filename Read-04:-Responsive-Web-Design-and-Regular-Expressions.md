@@ -2,6 +2,8 @@
 * [CSS Grid Garden](https://cssgridgarden.com/)
   * Complete all steps of this tutorial
 
+`display: grid;` Displays content in the grid format.
+
 `grid-column-start: int;` where int is a starting column location.  
 
 `grid-column-end: int;` where int is the ending column location.  
