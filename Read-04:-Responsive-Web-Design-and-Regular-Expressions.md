@@ -40,3 +40,6 @@ There are also fractional units with fr.
 * [RegExr - Pay particular attention to the cheatsheet](https://regexr.com/)
 * [Regex Tutorial](https://medium.com/factory-mind/regex-tutorial-a-simple-cheatsheet-by-examples-649dc1c3f285)
 * [Regex 101](https://regex101.com/)
+
+**RegEx**
+Regex search patterns are placed within 2 slash character on either end `/` and a flag on the end defining global with `g`, multi line with `m` and `i` with for case insensitive.  for example `/ <regex search pattern> /g`.
