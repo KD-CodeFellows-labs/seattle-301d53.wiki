@@ -48,3 +48,31 @@ Regex search patterns are placed within 2 slash character on either end `/` and 
 
 > One of the most interesting features is that once you’ve learned the syntax, you can actually use this tool in (almost) all programming languages ​​(JavaScript, Java, VB, C #, C / C++, Python, Perl, Ruby, Delphi, R, Tcl, and many others) with the slightest distinctions about the support of the most advanced features and syntax versions supported by the engines)
 
+### Some references:
+- Anchors
+  - Start of match `\G`
+  - Start of string `^`
+- Escaped characters
+  - tab `\t`
+  - line feed `\n`
+- Meta Sequences : 
+  - Any single character `.`
+  - Any whitespace character `\s`
+- Lookaround
+  - positive lookahead `(?=ABC)`
+  - negative lookahead `(?!ABC)`
+- Quantifiers
+  - Zero or one of a `a?`
+  - Zero or more of a `a*`
+- Group Constructs
+  - Capture everything enclosed `(...)`
+  - Match everything enclosed `(?:...)`
+- Character Classes
+  - A single character of: a, b, or c `[abc]`
+  - A character in the range a-z `[a-z]`
+- Flags/Modifiers
+  - Global `g`
+  - case insensitive `i`
+- Substitution
+  - Complete match contents `\0`
+  - Contents in capture group 1 `\1`
