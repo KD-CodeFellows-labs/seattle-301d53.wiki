@@ -45,3 +45,6 @@ There are also fractional units with fr.
 
 **RegEx**
 Regex search patterns are placed within 2 slash character on either end `/` and a flag on the end defining global with `g`, multi line with `m` and `i` with for case insensitive.  for example `/ <regex search pattern> /g`.
+
+> One of the most interesting features is that once you’ve learned the syntax, you can actually use this tool in (almost) all programming languages ​​(JavaScript, Java, VB, C #, C / C++, Python, Perl, Ruby, Delphi, R, Tcl, and many others) with the slightest distinctions about the support of the most advanced features and syntax versions supported by the engines)
+
