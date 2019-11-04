@@ -18,3 +18,11 @@ To install(using npm) and run(Node) various build tools to help develop modern J
 
 Node.js lets you run JavaScript on the server.  
 ![Nodes execution model](https://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2012/10/1516152673node_event_loop.png)
+
+Node.js is single-threaded also event-driven, put very little overhead on a server.
+
+There are Downsides, limitations due to single thread, 
+
+Node.js is well suited for apps that require real-time interaction or collaboration (see [CodeShare](https://codeshare.io/)).  
+
+Advantages 
