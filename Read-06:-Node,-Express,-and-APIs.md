@@ -25,4 +25,4 @@ There are Downsides, limitations due to single thread,
 
 Node.js is well suited for apps that require real-time interaction or collaboration (see [CodeShare](https://codeshare.io/)).  
 
-Advantages 
+Advantages of using Node.js on the server side is speed and scalability but also no need to switch to another language or mode from what is being used on the front end.
