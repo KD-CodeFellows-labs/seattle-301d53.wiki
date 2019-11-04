@@ -4,3 +4,17 @@
 ### What is Node and When Should I Use It?
 
 > Node.js® is a JavaScript runtime built on Chrome’s V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient
+
+Node is built on the Google Chrome V8 JavaScript Engine, Node.js is a JavaScript runtime.
+
+**Install** Either use Node Binaries or a Version Manager.
+Node.js has excellent ES6 Support
+npm is the JavaScript Package Manager along with being the worlds largest software registry.
+
+Either Install a package Globally or Locally.  
+
+What Is Node.js Used For
+To install(using npm) and run(Node) various build tools to help develop modern JavaScript apps.  JavaScript frameworks all rely on Node to create a sensible dev environment.
+
+Node.js lets you run JavaScript on the server.  
+![Nodes execution model](https://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2012/10/1516152673node_event_loop.png)
