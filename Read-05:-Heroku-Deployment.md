@@ -13,6 +13,9 @@
 Done, my sample page is running here;
 [https://vast-tor-34658.herokuapp.com/](https://vast-tor-34658.herokuapp.com/)
 
+## From Class 06
+`npm i` will install node modules if any exist in the package.json but are not present on the system.
+
 **Skim**
 [Deploying a Simple Blog to Heroku](https://howtonode.org/deploy-blog-to-heroku)
 
