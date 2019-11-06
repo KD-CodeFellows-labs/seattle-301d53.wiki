@@ -1,6 +1,12 @@
 **Read**
 
 - [Complete SQLBolt (Intro, Lessons 1-4, 13-18)](http://sqlbolt.com/)
+The below is a simple SQL query that query's a table called mytable and returns all of the table.
+```SQL
+SELECT * 
+FROM mytable;
+```
+
 - Practice SQL on [W3 Schools](https://www.w3schools.com/sql/trysql.asp?filename=trysql_select_all) - This resource has sample databases you can use to practice writing SQL queries.
 
 **Reference**
