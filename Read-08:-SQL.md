@@ -6,6 +6,7 @@ The below is a simple SQL query that query's a table called mytable and returns 
 SELECT * 
 FROM mytable;
 ```
+The above selects all of the columns from the mytable Table.
 
 - Practice SQL on [W3 Schools](https://www.w3schools.com/sql/trysql.asp?filename=trysql_select_all) - This resource has sample databases you can use to practice writing SQL queries.
 
