@@ -11,6 +11,7 @@ The above selects all of the columns from the mytable Table.
 A WHERE clause allows us filter in a SQL Query.  Along with an operator you can filter queries to a group.  
 
 | Operator                | Condition                                            | SQL Example |
+
 | =, !=, < <=, >, >=      | Standard numerical operators                         | col_name != 4 |
 
 
