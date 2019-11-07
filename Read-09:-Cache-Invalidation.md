@@ -23,3 +23,14 @@ Immutability means that data is not changed in place but the data is copied and 
 **Skim**
 
 - [Promise.all()](https://javascript.info/promise-api)
+
+> There are 5 static methods of Promise class:
+
+`Promise.all(promises)` – waits for all promises to resolve and returns an array of their results. If any of the given promises rejects, it becomes the error of Promise.all, and all other results are ignored.
+`Promise.allSettled(promises)` (recently added method) – waits for all promises to settle and returns their results as an array of objects with:
+state: "fulfilled" or "rejected"
+value (if fulfilled) or reason (if rejected).
+`Promise.race(promises)` – waits for the first promise to settle, and its result/error becomes the outcome.
+`Promise.resolve(value)` – makes a resolved promise with the given value.
+`Promise.reject(error)` – makes a rejected promise with the given error.
+Of these five, `Promise.all` is probably the most common in practice.
