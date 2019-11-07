@@ -13,6 +13,13 @@ Immutability means that data is not changed in place but the data is copied and 
 
 - [Refactoring Javascript for Readability](https://dev.to/healeycodes/refactoring-javascript-for-performance-and-readability-with-examples-1hec)
 
+**Strategies for refactoring code**
+- Return early from functions:
+- Cache variables so functions can be read like sentences:
+- Check for Web APIs before implementing your own functionality:
+
+> It's important to get your code right the first time because in many businesses there isn't much value in refactoring. Or at least, it's hard to convince stakeholders that eventually uncared for codebases will grind productivity to a halt.
+
 **Skim**
 
 - [Promise.all()](https://javascript.info/promise-api)
