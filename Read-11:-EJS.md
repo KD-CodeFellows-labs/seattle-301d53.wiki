@@ -1,6 +1,6 @@
 **Read**
 * [Watch EJS tutorial from WalkThroughCode on YouTube, Videos 1-5](https://www.youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt)
-* Note that this series of videos should take approximately 20 minutes to watch
+  * Note that this series of videos should take approximately 20 minutes to watch
 
 **Skim**
 * Skim: [EJS Tutorial](https://scotch.io/tutorials/use-ejs-to-template-your-node-application)
