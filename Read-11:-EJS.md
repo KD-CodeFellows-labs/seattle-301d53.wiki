@@ -11,4 +11,11 @@ EJS is a templating tool like handlebars that lets you create html with minimal 
 **Reference**
 * Reference: [Google Books API Docs](https://developers.google.com/books/docs/v1/using#WorkingVolumes)
   * Specifically the section about working with Volumes. Review the sample request and response. Practice making requests using Postman and consider the possible properties of the response that you may want to include in your book application.
+  
+> Here is an example of searching for Daniel Keyes' "Flowers for Algernon":
+
+`GET https://www.googleapis.com/books/v1/volumes?q=flowers+inauthor:keyes&key=yourAPIKey`
+
+The only required parameter here is `q`.
+
 * Reference: [EJS Docs](http://ejs.co/)
