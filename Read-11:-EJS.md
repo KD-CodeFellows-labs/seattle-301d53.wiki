@@ -1,6 +1,7 @@
 **Read**
 * [Watch EJS tutorial from WalkThroughCode on YouTube, Videos 1-5](https://www.youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt)
   * Note that this series of videos should take approximately 20 minutes to watch
+  - EJS is a templating tool like handlebars that lets you create html with minimal javascript.  In you templates to can create loops and if else statements.
 
 **Skim**
 * Skim: [EJS Tutorial](https://scotch.io/tutorials/use-ejs-to-template-your-node-application)
